@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Rounded background -->
+  <rect width="48" height="48" rx="12" fill="#1e1b4b"/>
+  <!-- Bar chart bars going up -->
+  <rect x="8" y="28" width="7" height="12" rx="2" fill="#6366f1"/>
+  <rect x="18" y="20" width="7" height="20" rx="2" fill="#818cf8"/>
+  <rect x="28" y="13" width="7" height="27" rx="2" fill="#a5b4fc"/>
+  <!-- Trend line over bars -->
+  <polyline points="11.5,26 21.5,17 31.5,10 40,7" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Dot at top of trend line -->
+  <circle cx="40" cy="7" r="2.5" fill="#38bdf8"/>
+</svg>
